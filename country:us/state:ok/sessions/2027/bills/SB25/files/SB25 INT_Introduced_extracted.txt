@@ -1,0 +1,675 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 25 By: Sacchieri
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to driver licenses; amending Section
+7
+3, Chapter 282, O.S.L. 2022, as last amended by
+8
+Section 89, Chapter 445, O.S.L. 2026 (47 O.S. Supp.
+8
+2026, Section 3-103), which relates to the Executive
+9
+Director of Service Oklahoma; providing for removal
+9
+in certain circumstance; defining term; requiring
+10
+certain personal information be stored in certain
+10
+database; providing for certain waiver; providing
+11
+certain permissible use of certain information in
+11
+certain period; requiring Service Oklahoma to delete
+12
+certain information after certain period; allowing
+12
+for certain use of certain driver license or
+13
+identification card; creating process for Service
+13
+Oklahoma to issue certain license or identification
+14
+card without a photo; requiring certain attestation
+14
+from Service Oklahoma; providing for certain review
+15
+by the Chief Information Officer and the State
+15
+Auditor and Inspector; requiring removal of the
+16
+Executive Director of Service Oklahoma in certain
+16
+circumstance; providing for promulgation of rules;
+17
+updating statutory language; updating statutory
+17
+references; providing for codification; and declaring
+18
+an emergency.
+18
+19
+19
+20
+20
+21
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+21
+22
+SECTION 1. AMENDATORY Section 3, Chapter 282, O.S.L.
+22
+23
+2022, as last amended by Section 89, Chapter 445, O.S.L. 2026 (47
+23
+24
+O.S. Supp. 2026, Section 3-103), is amended to read as follows:
+24
+Req. No. 80 Page 1
+
+1
+Section 3-103. A. The Executive Director of Service Oklahoma
+1
+2
+shall be appointed by the Governor with the advice and consent of
+2
+3
+the Senate. The Executive Director shall serve at the pleasure of
+3
+4
+the Governor and may be removed or replaced without cause.
+4
+5
+Compensation for the Executive Director shall be determined pursuant
+5
+6
+to Section 3601.2 of Title 74 of the Oklahoma Statutes. The
+6
+7
+Executive Director may be removed from office by a two-thirds (2/3)
+7
+8
+vote of the members elected to and constituting each chamber of the
+8
+9
+Oklahoma Legislature or as provided for in Section 2 of this act.
+9
+10
+B. The Executive Director of Service Oklahoma shall be the
+10
+11
+chief executive officer of Service Oklahoma and shall act for
+11
+12
+Service Oklahoma in all matters except as may be otherwise provided
+12
+13
+by law. The powers and duties of the Executive Director shall
+13
+14
+include, but not be limited to:
+14
+15
+1. Organize Service Oklahoma in a manner to efficiently achieve
+15
+16
+the objectives of Service Oklahoma;
+16
+17
+2. Supervise all activities of Service Oklahoma;
+17
+18
+3. Administer programs and policies of Service Oklahoma;
+18
+19
+4. Employ, discharge, appoint, contract, and fix duties and
+19
+20
+compensation of employees at the discretion of the Executive
+20
+21
+Director;
+21
+22
+5. Appoint assistants, deputies, officers, investigators,
+22
+23
+attorneys, and other employees as may be necessary to carry out
+23
+24
+functions of Service Oklahoma;
+24
+Req. No. 80 Page 2
+
+1
+6. Prescribe rules and regulations for the operation of Service
+1
+2
+Oklahoma;
+2
+3
+7. Provide input and recommendations to the Service Oklahoma
+3
+4
+Operator Board on all matters including branding and physical
+4
+5
+standardization requirements, customer service metrics, analysis,
+5
+6
+and improvement processes for licensed operators, and processes for
+6
+7
+termination of licensed operators for failure to comply with the
+7
+8
+customer service metrics;
+8
+9
+8. Establish internal policies and procedures;
+9
+10
+9. Prescribe and provide suitable forms deemed necessary to
+10
+11
+carry out the functions of Service Oklahoma and any other laws the
+11
+12
+enforcement and administration of which are vested in Service
+12
+13
+Oklahoma;
+13
+14
+10. Establish such divisions, sections, committees, advisory
+14
+15
+committees, offices, and positions in Service Oklahoma as the
+15
+16
+Executive Director deems necessary to carry out the functions of
+16
+17
+Service Oklahoma;
+17
+18
+11. Accept and disburse grants, allotments, gifts, devises,
+18
+19
+bequests, funds, appropriations, and other property made or offered
+19
+20
+to Service Oklahoma; and
+20
+21
+12. Create the budget for Service Oklahoma to be submitted to
+21
+22
+the Legislature each year.
+22
+23
+C. The salary and other expenses for the Executive Director
+23
+24
+shall be budgeted as a separate line item through Service Oklahoma.
+24
+Req. No. 80 Page 3
+
+1
+The operating expenses of Service Oklahoma shall be set by the
+1
+2
+Executive Director and shall be budgeted as a separate line item
+2
+3
+through Service Oklahoma.
+3
+4
+D. 1. The Executive Director of Service Oklahoma shall direct
+4
+5
+all purchases, hiring, procurement, and budget for Service Oklahoma
+5
+6
+and establish, implement, and enforce policies and procedures
+6
+7
+related thereto, consistent with the Oklahoma Central Purchasing
+7
+8
+Act. Service Oklahoma and the Executive Director shall be subject
+8
+9
+to the requirements of the Public Competitive Bidding Act of 1974,
+9
+10
+the Oklahoma Lighting Energy Conservation Act, and the Public
+10
+11
+Facilities Act.
+11
+12
+2. The Executive Director of Service Oklahoma, or any employee
+12
+13
+or agent of the Executive Director of Service Oklahoma acting within
+13
+14
+the scope of delegated authority, shall have the same power and
+14
+15
+authority related to purchases, hiring, procurement, and budget for
+15
+16
+Service Oklahoma as outlined in paragraph 1 of this subsection for
+16
+17
+Service Oklahoma as the State Purchasing Director has for all
+17
+18
+acquisitions used or consumed by state agencies as established in
+18
+19
+the Oklahoma Central Purchasing Act. Such authority shall,
+19
+20
+consistent with the authority granted to the State Purchasing
+20
+21
+Director, include the power to designate financial or proprietary
+21
+22
+information submitted by a bidder confidential and reject all
+22
+23
+requests to disclose the information so designated, if the Executive
+23
+24
+Director of Service Oklahoma requires the bidder to submit the
+24
+Req. No. 80 Page 4
+
+1
+financial or proprietary information with a bid, proposal, or
+1
+2
+quotation.
+2
+3
+E. Service Oklahoma shall determine the compensation to be
+3
+4
+retained by licensed operators.
+4
+5
+1. Before the last day in September in every even-numbered
+5
+6
+year, Service Oklahoma shall review the compensation paid to
+6
+7
+licensed operators and, if necessary, change the compensation.
+7
+8
+Service Oklahoma shall engage an independent third party to evaluate
+8
+9
+the compensation paid to licensed operators who shall provide any
+9
+10
+recommendations no later than November 1 in the even-numbered year.
+10
+11
+Any recommended change in licensed operator compensation shall be
+11
+12
+finalized by Service Oklahoma no later than the third Tuesday of
+12
+13
+November in the even-numbered year. Notice of such recommendation
+13
+14
+shall be electronically provided to the Governor, the President Pro
+14
+15
+Tempore and the Chair of the Appropriations Committee of the Senate,
+15
+16
+and the Speaker and the Chair of the Appropriations and Budget
+16
+17
+Committee of the House of Representatives utilizing the centralized
+17
+18
+filing system provided for in Section 378 600 of this act Title 75
+18
+19
+of the Oklahoma Statutes.
+19
+20
+2. Any change in licensed operator compensation, unless
+20
+21
+rejected or amended as provided by this subsection, shall become
+21
+22
+effective on July 1 of the following calendar year. Any amendment
+22
+23
+passed by a majority vote of each house of the Legislature shall
+23
+24
+24
+Req. No. 80 Page 5
+
+1
+become effective as provided by the amendment unless vetoed by the
+1
+2
+Governor.
+2
+3
+SECTION 2. NEW LAW A new section of law to be codified
+3
+4
+in the Oklahoma Statutes as Section 6-110.6 of Title 47, unless
+4
+5
+there is created a duplication in numbering, reads as follows:
+5
+6
+A. As used in this section, “personally identifiable
+6
+7
+information” means an individual’s:
+7
+8
+1. Full legal name;
+8
+9
+2. Date of birth;
+9
+10
+3. Gender;
+10
+11
+4. Driver license or identification card number;
+11
+12
+5. Biometric data, including but not limited to digital facial
+12
+13
+photographs, facial biometrics, finger images, and minutia data;
+13
+14
+6. Address of principal residence; and
+14
+15
+7. Signature.
+15
+16
+Personally identifiable information shall not include an
+16
+17
+individual’s Social Security number.
+17
+18
+B. Personally identifiable information required to be provided
+18
+19
+during the application process for a REAL ID Noncompliant Driver
+19
+20
+License or Identification Card shall be stored in a separate and
+20
+21
+siloed database from the database used to store personally
+21
+22
+identifiable information provided to receive a REAL ID Compliant
+22
+23
+Driver License or Identification Card.
+23
+24
+24
+Req. No. 80 Page 6
+
+1
+C. 1. Any applicant for a REAL ID Noncompliant Driver License
+1
+2
+or Identification Card, except as provided for in paragraph 3 of
+2
+3
+this subsection, may request a biometric data waiver from Service
+3
+4
+Oklahoma.
+4
+5
+2. Upon the acceptance of such waiver, Service Oklahoma shall:
+5
+6
+a. provide a paper receipt to the waiver applicant,
+6
+7
+confirming acceptance of such waiver,
+7
+8
+b. delete all personally identifiable information and any
+8
+9
+duplication of such information related to the waiver
+9
+10
+applicant within ninety (90) days of collection,
+10
+11
+c. not utilize any personally identifiable information
+11
+12
+related to the waiver applicant for any purpose other
+12
+13
+than the performance of background checks to determine
+13
+14
+if the applicant has a currently issued license or
+14
+15
+identification card under a different name or
+15
+16
+identity,
+16
+17
+d. not provide any personally identifiable information
+17
+18
+related to the waiver applicant to any third-party
+18
+19
+entity for any purpose, and
+19
+20
+e. not provide any personally identifiable information
+20
+21
+related to the waiver applicant to any court,
+21
+22
+governmental entity, or law enforcement agency without
+22
+23
+a valid warrant.
+23
+24
+24
+Req. No. 80 Page 7
+
+1
+3. An applicant for a REAL ID Noncompliant Driver License or
+1
+2
+Identification Card with a felony conviction shall be disqualified
+2
+3
+from requesting such waiver.
+3
+4
+D. No applicant for a renewal of a REAL ID Noncompliant Driver
+4
+5
+License or Identification Card shall be required to provide
+5
+6
+additional personally identifiable information at the time of
+6
+7
+renewal if such applicant can produce the valid REAL ID Noncompliant
+7
+8
+Driver License or Identification Card the applicant is seeking to
+8
+9
+renew.
+9
+10
+E. Service Oklahoma shall issue a REAL ID Noncompliant Driver
+10
+11
+License or Identification Card that lacks a photo to an otherwise
+11
+12
+qualified applicant who requests an exemption from such photo on the
+12
+13
+basis of religious belief. The application process for such
+13
+14
+applicant shall instead require the fingerprinting of each of the
+14
+15
+applicant’s index fingers; the results of such fingerprinting and
+15
+16
+any duplications of such shall be deleted within ninety (90) days of
+16
+17
+collection.
+17
+18
+F. 1. Every six (6) months after the effective date of this
+18
+19
+act, Service Oklahoma shall attest via an electronic report to the
+19
+20
+Governor, the President Pro Tempore of the Senate, and the Speaker
+20
+21
+of the House of Representatives utilizing the centralized filing
+21
+22
+system provided for in Section 600 of Title 75 of the Oklahoma
+22
+23
+Statutes that it is in compliance with the provisions of this
+23
+24
+section.
+24
+Req. No. 80 Page 8
+
+1
+2. The Chief Information Officer of the Information Services
+1
+2
+Division of the Office of Management and Enterprise Services and the
+2
+3
+State Auditor and Inspector shall annually perform a joint review of
+3
+4
+Service Oklahoma’s compliance with the provisions of this section
+4
+5
+and electronically report the results of such review to the
+5
+6
+Governor, the President Pro Tempore of the Senate, and the Speaker
+6
+7
+of the House of Representatives utilizing the centralized filing
+7
+8
+system provided for in Section 600 of Title 75 of the Oklahoma
+8
+9
+Statutes.
+9
+10
+3. If Service Oklahoma is found to be out of compliance with
+10
+11
+the provisions of this section in the joint review provided for in
+11
+12
+paragraph 2 of this subsection, the Executive Director of Service
+12
+13
+Oklahoma shall be removed from office effective on the date the
+13
+14
+review was reported to the Governor, the President Pro Tempore of
+14
+15
+the Senate, and the Speaker of the House of Representatives.
+15
+16
+G. Service Oklahoma shall promulgate rules as necessary to
+16
+17
+implement the provisions of this section.
+17
+18
+SECTION 3. It being immediately necessary for the preservation
+18
+19
+of the public peace, health or safety, an emergency is hereby
+19
+20
+declared to exist, by reason whereof this act shall take effect and
+20
+21
+be in full force from and after its passage and approval.
+21
+22
+22
+23
+61-1-80 BRC 12/8/2026 4:15:32 PM
+23
+24
+24
+Req. No. 80 Page 9

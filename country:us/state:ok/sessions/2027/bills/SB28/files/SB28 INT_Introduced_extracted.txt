@@ -1,0 +1,529 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 28 By: Hamilton
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to schools; defining terms; requiring
+7
+each school district and charter school to conduct
+8
+certain audit, remove certain books or materials, and
+8
+submit to the State Department of Education certain
+9
+listing annually by certain date; requiring
+9
+submission of certain attestation; requiring certain
+10
+catalog to be publicly accessible; prohibiting
+10
+certain library from purchasing or having certain
+11
+books or other materials; providing certain
+11
+construction; providing process for reporting
+12
+suspected violations; providing for notification;
+12
+requiring a public meeting within certain time period
+13
+under certain circumstances; requiring certain
+13
+advance meeting notice; requiring public comment;
+14
+providing for appeal to the State Department of
+14
+Education; requiring certain investigation and
+15
+notification of investigation findings; allowing a
+15
+school district or charter school to request certain
+16
+hearing within certain time period; directing the
+16
+State Board of Education to review certain
+17
+information and vote on certain determination;
+17
+authorizing certain designation of a school for
+18
+certain noncompliance; providing graduated penalty
+18
+for noncompliance; providing for promulgation of
+19
+rules; providing for codification; providing an
+19
+effective date; and declaring an emergency.
+20
+20
+21
+21
+22
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+22
+23
+23
+24
+24
+Req. No. 276 Page 1
+
+1
+SECTION 1. NEW LAW A new section of law to be codified
+1
+2
+in the Oklahoma Statutes as Section 11-203 of Title 70, unless there
+2
+3
+is created a duplication in numbering, reads as follows:
+3
+4
+A. As used in this section:
+4
+5
+1. “Harmful to minors” has the same meaning as provided in
+5
+6
+Section 1040.75 of Title 21 of the Oklahoma Statutes;
+6
+7
+2. “Library” means a school library, media program, classroom
+7
+8
+library, or any other collection of books or other materials, print
+8
+9
+or digital, that are maintained by a school district or charter
+9
+10
+school or its employees for use by students and that do not qualify
+10
+11
+as textbooks approved by the State Textbook Committee pursuant to
+11
+12
+Sections 16-101 through 16-124 of Title 70 of the Oklahoma Statutes;
+12
+13
+3. “Nudity” has the same meaning as provided in Section 1040.75
+13
+14
+of Title 21 of the Oklahoma Statutes;
+14
+15
+4. “School library” means the library maintained by a school
+15
+16
+district or charter school for use by students; and
+16
+17
+5. “Sexually explicit content” means any communication,
+17
+18
+language, or material including a written description, illustration,
+18
+19
+photographic image, video image, or audio file that describes,
+19
+20
+depicts, or portrays actual or simulated sexual intercourse, deviate
+20
+21
+sexual intercourse, rape, sexual bestiality, masturbation, sado-
+21
+22
+masochistic abuse, incest, molestation, necrophilia, or lewd
+22
+23
+exhibition of the genitals, anus, or any portion of the female
+23
+24
+breast below the top of the areola.
+24
+Req. No. 276 Page 2
+
+1
+B. By October 1, 2027, and by every October 1 thereafter, each
+1
+2
+school district and charter school in this state shall:
+2
+3
+1. Audit all books and other materials available in its library
+3
+4
+and remove any book or other material containing or depicting
+4
+5
+sexually explicit content, nudity, or material that is harmful to
+5
+6
+minors; and
+6
+7
+2. Submit to the State Department of Education a complete
+7
+8
+listing of all books and other materials available in its school
+8
+9
+library. To fulfill the requirement of this subsection, a school
+9
+10
+district or charter school superintendent shall submit an
+10
+11
+attestation that the public online school library catalog or
+11
+12
+catalogs contain a complete and accurate list of books and other
+12
+13
+materials accompanied by the website for accessing the relevant
+13
+14
+catalog or catalogs. An online library catalog shall be accessible
+14
+15
+to the general public without requiring a password or login
+15
+16
+credential.
+16
+17
+C. A library in a school district or charter school shall be
+17
+18
+prohibited from purchasing or having any books or other materials
+18
+19
+containing or depicting sexually explicit content, nudity, or
+19
+20
+material that is harmful to minors.
+20
+21
+D. Nothing in this section shall prohibit a student from
+21
+22
+reading, owning, possessing, or discussing any book obtained without
+22
+23
+the assistance or encouragement of a school district or charter
+23
+24
+school, its employees, or its libraries; provided, however, nothing
+24
+Req. No. 276 Page 3
+
+1
+in this section shall be construed to allow a student to bring
+1
+2
+materials containing or depicting sexually explicit content, nudity,
+2
+3
+or material that is harmful to minors on the grounds of a school
+3
+4
+district or charter school.
+4
+5
+E. 1. The parent or legal guardian of a student enrolled in a
+5
+6
+school district or charter school, a resident of a school district,
+6
+7
+or an individual who resides within the boundaries of the school
+7
+8
+district in which a charter school is located may submit a formal
+8
+9
+challenge regarding a suspected violation of the provisions of this
+9
+10
+section to the principal of the school district site or charter
+10
+11
+school site where the suspected violation is located. The formal
+11
+12
+challenge shall include a written complaint summarizing the alleged
+12
+13
+violation including the time, date, and location of the alleged
+13
+14
+violation and the identity of any person involved.
+14
+15
+2. Upon receipt of a formal challenge, the principal shall
+15
+16
+immediately remove the book or other material from school premises
+16
+17
+until a final decision has been determined pursuant to the
+17
+18
+provisions of this subsection. The principal shall notify the
+18
+19
+superintendent of the school district or charter school of the
+19
+20
+formal challenge within three (3) business days of its receipt. The
+20
+21
+superintendent of the school district or charter school shall:
+21
+22
+a. permanently remove the book or other material if it is
+22
+23
+deemed to contain or depict sexually explicit content,
+23
+24
+nudity, or material that is harmful to minors and
+24
+Req. No. 276 Page 4
+
+1
+notify the school district board of education or the
+1
+2
+charter school governing body within one (1) business
+2
+3
+day of permanently removing the book or other
+3
+4
+material, or
+4
+5
+b. deny the formal challenge and notify the school
+5
+6
+district board of education or the charter school
+6
+7
+governing body within one (1) business day of issuing
+7
+8
+the denial.
+8
+9
+3. If the superintendent of the school district or charter
+9
+10
+school denies the formal challenge, the school district board of
+10
+11
+education or the charter school governing body shall hold a public
+11
+12
+meeting within thirty (30) business days of issuing the denial to
+12
+13
+determine whether to uphold or overturn the denial. Notice of the
+13
+14
+public meeting shall be posted five (5) days in advance, and the
+14
+15
+meeting shall allow a minimum of forty-five (45) minutes for public
+15
+16
+comment.
+16
+17
+4. If the school district board of education or the charter
+17
+18
+school governing body upholds the denial of a formal challenge, the
+18
+19
+individual who submitted the formal challenge may appeal the
+19
+20
+decision to the State Department of Education. The Department shall
+20
+21
+conduct an investigation to determine whether a violation occurred.
+21
+22
+The Department shall notify the individual who submitted the appeal
+22
+23
+and the school district or charter school of the findings of the
+23
+24
+investigation.
+24
+Req. No. 276 Page 5
+
+1
+5. If the Department determines a violation occurred, the
+1
+2
+school district or charter school shall have fourteen (14) business
+2
+3
+days to request a hearing before the State Board of Education. The
+3
+4
+Board shall review the alleged violation, the findings of the
+4
+5
+Department’s investigation, and the response from the school
+5
+6
+district or charter school and vote on whether to uphold the
+6
+7
+Department’s determination.
+7
+8
+6. If the State Board of Education votes to uphold the State
+8
+9
+Department of Education’s determination, the Board is authorized to
+9
+10
+report a school district or charter school as deficient on the
+10
+11
+accreditation report for noncompliance with the provisions of this
+11
+12
+section.
+12
+13
+7. Upon a finding of noncompliance with the provisions of
+13
+14
+subsections B and C of this section by the State Board of Education,
+14
+15
+a school district or charter school shall have thirty (30) days to
+15
+16
+comply with the determination.
+16
+17
+a. If the State Department of Education determines that a
+17
+18
+school district or charter school has failed to comply
+18
+19
+with the State Board of Education’s determination
+19
+20
+after thirty (30) days, the noncompliant school
+20
+21
+district or charter school shall receive a two-percent
+21
+22
+reduction in state funding for the fiscal year
+22
+23
+following the fiscal year of noncompliance.
+23
+24
+24
+Req. No. 276 Page 6
+
+1
+b. If the Department determines that a school district or
+1
+2
+charter school has failed to comply with the Board’s
+2
+3
+determination after sixty (60) days of its issuance,
+3
+4
+the noncompliant school district or charter school
+4
+5
+shall receive an additional two-percent reduction in
+5
+6
+state funding for the fiscal year following the fiscal
+6
+7
+year of noncompliance.
+7
+8
+c. If the Department determines that a school district or
+8
+9
+charter school has failed to comply with the Board’s
+9
+10
+determination after ninety (90) days of its issuance,
+10
+11
+the noncompliant school district or charter school
+11
+12
+shall receive an additional one-percent reduction in
+12
+13
+state funding for the fiscal year following the fiscal
+13
+14
+year of noncompliance.
+14
+15
+F. The State Board of Education shall promulgate rules to
+15
+16
+implement the provisions of this section.
+16
+17
+SECTION 2. This act shall become effective July 1, 2027.
+17
+18
+SECTION 3. It being immediately necessary for the preservation
+18
+19
+of the public peace, health, or safety, an emergency is hereby
+19
+20
+declared to exist, by reason whereof this act shall take effect and
+20
+21
+be in full force from and after its passage and approval.
+21
+22
+22
+23
+61-1-276 EB 12/9/2026 2:53:06 PM
+23
+24
+24
+Req. No. 276 Page 7

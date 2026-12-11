@@ -1,0 +1,145 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+1
+STATE OF OKLAHOMA
+1
+2
+1st Session of the 61st Legislature (2027)
+2
+3
+SENATE BILL 36 By: Sacchieri
+3
+4
+4
+5
+5
+6
+AS INTRODUCED
+6
+7
+An Act relating to environment and natural resources;
+7
+prohibiting certain actions related to weather
+8
+modification; establishing penalty; construing
+8
+provisions; repealing 82 O.S. 2021, Sections 1087.1,
+9
+1087.2, 1087.3, 1087.4, 1087.5, 1087.6, 1087.7,
+9
+1087.8, 1087.9, 1087.10, 1087.11, 1087.12, 1087.13,
+10
+1087.14, 1087.15, 1087.16, 1087.17, 1087.18, 1087.19,
+10
+1087.20, 1801.1, 1801.2, and 1801.4, which relate to
+11
+the Oklahoma Weather Modification Act; providing for
+11
+codification; and providing an effective date.
+12
+12
+13
+13
+14
+BE IT ENACTED BY THE PEOPLE OF THE STATE OF OKLAHOMA:
+14
+15
+SECTION 1. NEW LAW A new section of law to be codified
+15
+16
+in the Oklahoma Statutes as Section 2-5-131 of Title 27A, unless
+16
+17
+there is created a duplication in numbering, reads as follows:
+17
+18
+A. The intentional injection, release, or dispersion, by any
+18
+19
+means, of chemicals, chemical compounds, substances, or apparatus
+19
+20
+within the borders of this state into the atmosphere with express
+20
+21
+purpose of affecting temperature, weather, or the intensity of
+21
+22
+sunlight is prohibited.
+22
+23
+23
+24
+24
+Req. No. 78 Page 1
+
+1
+B. Any person convicted of a violation of this section shall be
+1
+2
+guilty of a misdemeanor punishable by a fine not to exceed Ten
+2
+3
+Thousand Dollars ($10,000.00).
+3
+4
+C. The provisions of this section shall not be construed to
+4
+5
+prohibit the aerial application of fertilizers, pesticides,
+5
+6
+fungicides, or other products used for agricultural purposes.
+6
+7
+SECTION 2. REPEALER 82 O.S. 2021, Sections 1087.1,
+7
+8
+1087.2, 1087.3, 1087.4, 1087.5, 1087.6, 1087.7, 1087.8, 1087.9,
+8
+9
+1087.10, 1087.11, 1087.12, 1087.13, 1087.14, 1087.15, 1087.16,
+9
+10
+1087.17, 1087.18, 1087.19, 1087.20, 1801.1, 1801.2, and 1801.4, are
+10
+11
+hereby repealed.
+11
+12
+SECTION 3. This act shall become effective November 1, 2027.
+12
+13
+13
+14
+61-1-78 CN 12/11/2026 2:50:42 PM
+14
+15
+15
+16
+16
+17
+17
+18
+18
+19
+19
+20
+20
+21
+21
+22
+22
+23
+23
+24
+24
+Req. No. 78 Page 2
